@@ -1,0 +1,21 @@
+
+name: Hello GitHub Actions
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Display first message
+        run: echo "Hello GitHub Actions!"
+
+      - name: Display developer name
+        run: echo "I am learning CI/CD."
+
+      - name: Display current date
+        run: date
