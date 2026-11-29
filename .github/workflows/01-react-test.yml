@@ -6,7 +6,7 @@ on:
     branches:
       - main
     paths:
-      - '01-github-actions/react-test/**'
+      - '01-github-actions/data/**'
       - '.github/workflows/01-react-test.yml'
 
 jobs:
@@ -14,12 +14,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Display first message
-        run: echo "Hello GitHub Actions!"
-
-      - name: Display developer name
-        run: echo "I am learning CI/CD."
-
       - name: ismail alaouy
         run: echo "CI/CD."
 
