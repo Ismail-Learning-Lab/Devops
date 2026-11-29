@@ -6,7 +6,7 @@ on:
     branches:
       - main
     paths:
-      - '01-github-actions/02-ismail/**'
+      - '02-ismail/**'
       - '.github/workflows/01-react-test.yml'
 
 jobs:
