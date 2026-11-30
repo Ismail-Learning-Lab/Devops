@@ -1,5 +1,5 @@
 
-# Gestion des apprenants
+# Plateforme de gestion des apprenants
 
 Application web TP Git et DevOps.
 
