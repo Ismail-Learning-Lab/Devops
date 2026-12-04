@@ -15,6 +15,11 @@ jobs:
     name: Vérification et tests
     runs-on: ubuntu-latest
 
+    defaults:
+      run:
+        working-directory: ./01-Github/Atelier_2_ET_3/tp2-gestion-avancee
+
+
     steps:
       - name: Récupérer le code source
         uses: actions/checkout@v4
