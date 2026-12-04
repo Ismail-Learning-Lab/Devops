@@ -16,11 +16,10 @@ jobs:
   build:
     name: Vérifier et préparer le site
     runs-on: ubuntu-latest
-    
+
     defaults:
       run:
         working-directory: ./01-Github/Atelier_2_ET_3/tp2-gestion-avancee
-
 
     steps:
       - name: Récupérer le code
@@ -39,14 +38,14 @@ jobs:
 
       - name: Préparer les fichiers du site
         run: |
-          mkdir public
+          mkdir -p public
           cp index.html app.js validation.js public/
           if [ -f style.css ]; then cp style.css public/; fi
 
       - name: Préparer l'artefact Pages
         uses: actions/upload-pages-artifact@v3
         with:
-          path: public
+          path: 01-Github/Atelier_2_ET_3/tp2-gestion-avancee/public
 
   deploy:
     name: Publier le site
